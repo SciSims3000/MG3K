@@ -29,3 +29,5 @@ Seven engine tests pass using Node: rules, physical inventory limits, standard-d
 Juniper Green includes a persisted Help on/off toggle. With help off, legal-move highlights, move counts and analysis are hidden; all unused numbers can be attempted, and illegal attempts leave the turn unchanged. Five rows fit the standard deck; six do not. Custom compositions may support six rows.
 
 The floating SciSims home link reuses the atom mark from SciSims shared navigation. MG3K has its own SVG favicon.
+
+The full SciSims banner menu loads the shared SciSims navigation assets and links to Stage 4, Stage 5, Stage 6, Teacher Tools, Class and More. It collapses on mobile and hides in fullscreen/focus view.

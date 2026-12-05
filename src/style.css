@@ -8,3 +8,5 @@
 .scisims-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:7px;padding:10px 14px;border:1px solid #ffffff40;border-radius:40px;background:#0b2f6f;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 5px 20px #102d3233}.scisims-float svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.scisims-float:hover{background:#164a9b}body{padding-bottom:70px}.focus-view .scisims-float,:fullscreen .scisims-float{display:none}.focus-view{padding-bottom:0}
 @media print{.scisims-float{display:none}}
 .layout>.panel{min-width:0}.inventory>*{min-width:0}
+
+.focus-view #scisimsSiteNav{display:none!important}body.focus-view.has-scisims-simulation-nav{padding-top:0!important}
