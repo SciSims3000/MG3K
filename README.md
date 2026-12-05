@@ -1,0 +1,23 @@
+# Maths Games 3000
+
+Modular, dependency-free browser platform for SciSims3000. Serve this directory with `python3 -m http.server 8000`, then open http://localhost:8000. Run `node --test` for engine tests.
+
+## Modules
+
+- `src/engine.js`: pure legality, minimax, inventory, row enumeration and exact optimisation.
+- `src/app.js`: catalogue, game activities, accessible card selection, browser persistence and teacher guide.
+- `src/style.css`: responsive light/dark interface.
+
+Juniper Green: first move even; later moves are unused factors or multiples of the previous value; no move loses. Solver is exact with 18 or fewer remaining numbers and explicitly labelled heuristic otherwise.
+
+Card Pyramid: every row sums to 10, apex 10; shared physical inventory, duplicate values permitted only within deck counts. Choose height 3 or 4. Composition changes reset the board. Optimiser replaces the board and maximises complete pyramids; bounded searches never claim optimality.
+
+The standard four-row deck optimum is **2 pyramids**, leaving 20 cards. Three pyramids would need 21 cards in their three-card and four-card rows, totalling 60. But the smallest 21 cards in the deck total 66 (four each of 1–5 and one 6), so three are impossible. The solver constructs two, proving the optimum.
+
+## Deployment
+
+GitHub Pages can serve the root of `main` directly. Alternatively, select GitHub Actions as the Pages source and use the supplied test/deploy workflow. No build step or external runtime dependencies are required. Google Fonts is optional; system fonts are used if unavailable.
+
+## Extending
+
+Add a route and catalogue entry in `app.js`, keep mathematical rules in a separate pure module, and add invariant tests. No student accounts or backend; state stays in local storage.
