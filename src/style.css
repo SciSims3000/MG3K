@@ -10,3 +10,5 @@
 .layout>.panel{min-width:0}.inventory>*{min-width:0}
 
 .focus-view #scisimsSiteNav{display:none!important}body.focus-view.has-scisims-simulation-nav{padding-top:0!important}
+
+.scisims-site-nav .scisims-nav-toggle:hover,.scisims-site-nav .scisims-nav-toggle:focus-visible{background:rgba(255,255,255,.18);color:#fff;border-color:#ffffff80}
