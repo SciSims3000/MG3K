@@ -16,7 +16,7 @@ The standard four-row deck optimum is **2 pyramids**, leaving 20 cards. Three py
 
 ## Deployment
 
-GitHub Pages can serve the root of `main` directly. Alternatively, select GitHub Actions as the Pages source and use the supplied test/deploy workflow. No build step or external runtime dependencies are required. Google Fonts is optional; system fonts are used if unavailable.
+GitHub Pages serves the root of `main` using branch publishing. The supplied Actions workflow runs the engine tests on pushes and pull requests. Custom Actions publishing returned a GitHub deployment error, so branch publishing is used. No build step or external runtime dependencies are required. Google Fonts is optional; system fonts are used if unavailable.
 
 ## Extending
 
