@@ -21,3 +21,7 @@ GitHub Pages can serve the root of `main` directly. Alternatively, select GitHub
 ## Extending
 
 Add a route and catalogue entry in `app.js`, keep mathematical rules in a separate pure module, and add invariant tests. No student accounts or backend; state stays in local storage.
+
+## Verification
+
+Five engine tests pass using Node: rules, physical inventory limits, standard-deck optimality and conservation, impossible/custom decks, and height-three solutions. Browser checks cover catalogue routing, legal moves, analysis labelling, manual card placement, inventory updates, solver output and teacher guide. A 390px mobile viewport has no horizontal overflow. Native fullscreen depends on browser permission; a focus view is provided when it is unavailable (Escape exits).
