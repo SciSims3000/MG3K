@@ -1,11 +1,23 @@
 // The route is the canonical key for both the catalogue and the game page.
 // Only checked assets appear here; missing art must not request a placeholder.
 export const illustrations = Object.freeze({
+  "juniper": {
+    "path": "assets/games/juniper.webp",
+    "width": 1260,
+    "height": 540,
+    "alt": "Students study a large Juniper Green grid with the numbers 1 to 20, each appearing once."
+  },
   "pyramid": {
     "path": "assets/games/pyramid.webp",
     "width": 1260,
     "height": 540,
     "alt": "Students gather around a large sheet showing a four-row number-card pyramid, with every row adding to ten."
+  },
+  "nim": {
+    "path": "assets/games/nim.webp",
+    "width": 1260,
+    "height": 540,
+    "alt": "A student selects a counter from the middle of three separate three-counter piles on a large sheet."
   },
   "target24": {
     "path": "assets/games/target24.webp",
@@ -42,6 +54,18 @@ export const illustrations = Object.freeze({
     "width": 1260,
     "height": 540,
     "alt": "A student lifts a small coloured disc toward an empty peg while classmates watch."
+  },
+  "pegs": {
+    "path": "assets/games/pegs.webp",
+    "width": 1260,
+    "height": 540,
+    "alt": "A student points to a peg on a five-row triangular board with the top hole empty."
+  },
+  "dice": {
+    "path": "assets/games/dice.webp",
+    "width": 1260,
+    "height": 540,
+    "alt": "Students compare three differently numbered dice on a paper chart with a circular A-to-B-to-C-to-A advantage."
   },
   "sprouts": {
     "path": "assets/games/sprouts.webp",

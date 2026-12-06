@@ -2,6 +2,20 @@
 
 Original image-generated artwork for the overnight review. Each image is linked to its source game, with its exact generation prompt. Game controls precede artwork on all screen sizes. Missing images are not substituted with placeholders.
 
+## Juniper Green
+
+- Game: [#juniper](https://scisims3000.github.io/MG3K/#juniper)
+- Asset: [assets/games/juniper.webp](assets/games/juniper.webp)
+- Export: 1260 × 540 px (21:9) WebP
+- Alt text: Students study a large Juniper Green grid with the numbers 1 to 20, each appearing once.
+- Review: Unique and complete ordered 4×5 board.
+
+![Students study a large Juniper Green grid with the numbers 1 to 20, each appearing once.](assets/games/juniper.webp)
+
+**Generation prompt**
+
+Create one stand-alone extra-wide 21:9 original anime illustration. Australian high-school classroom, warm light through windows, four varied secondary students collaborating around a table. Same warm ochre/teal atmosphere and polished fine-line cel-shaded finish as a sunny classroom maths-game series. Draw a large flat cream sheet of paper in the foreground in plan view or very shallow perspective, making its rules and positions unmistakable. Keep the whole board clear of overlapping arms, and put all game evidence within the central vertical 65% so exact centre cropping preserves it. Do not add game titles, unrelated writing or logos. The ONLY board to draw is this: Precisely reproduce this tiny classroom Juniper Green number grid, each number once and exactly four rows of five. Row 1 `1 2 3 4 5`, row 2 `6 7 8 9 10`, row 3 `11 12 13 14 15`, row 4 `16 17 18 19 20`. Use large clean numeral shapes, tidy aligned columns and no other numerals anywhere. No highlights, arrows or alterations; one student considers a next move with her pencil above the paper.
+
 ## Card Pyramid
 
 - Game: [#pyramid](https://scisims3000.github.io/MG3K/#pyramid)
@@ -15,6 +29,20 @@ Original image-generated artwork for the overnight review. Each image is linked 
 **Generation prompt**
 
 Create one original panoramic anime classroom illustration for the MG3K maths games series. Warm Australian afternoon classroom light, bright lively collaboration between varied secondary students, natural tender expressions, clean thin linework and cel-shaded painterly colour, chestnut and teal classroom accents, original characters. Three quarter overhead composition, students on either side of the central game. Game is the visual focus on an OVERSIZED white or cream sheet spread across the desk; make game paper and clues large and readable with most meaningful details within the central 60 percent vertically because final export is a wide 21:9 centre crop. Keep the whole paper arrangement in the safe crop, broad composition with breathing room at either edge. No banners, typography or labels except the mathematical numerals/marks explicitly required. No trademarked or copyrighted characters. Depict exactly this game, not a generic boardgame: Card Pyramid. large paper drawn with four horizontal rows, featuring cards 10 / 4,6 / 2,3,5 / 1,2,3,4, each row totals ten; cards are neatly arranged on the paper with clear handwritten numerals.
+
+## Nim
+
+- Game: [#nim](https://scisims3000.github.io/MG3K/#nim)
+- Asset: [assets/games/nim.webp](assets/games/nim.webp)
+- Export: 1260 × 540 px (21:9) WebP
+- Alt text: A student selects a counter from the middle of three separate three-counter piles on a large sheet.
+- Review: Three visible groups of three, consistent with a legal midgame position.
+
+![A student selects a counter from the middle of three separate three-counter piles on a large sheet.](assets/games/nim.webp)
+
+**Generation prompt**
+
+Create one stand-alone extra-wide 21:9 original anime illustration. Australian high-school classroom, warm light through windows, four varied secondary students collaborating around a table. Same warm ochre/teal atmosphere and polished fine-line cel-shaded finish as a sunny classroom maths-game series. Draw a large flat cream sheet of paper in the foreground in plan view or very shallow perspective, making its rules and positions unmistakable. Keep the whole board clear of overlapping arms, and put all game evidence within the central vertical 65% so exact centre cropping preserves it. Do not add game titles, unrelated writing or logos. The ONLY board to draw is this: The white paper has no text or lines. Exactly three well-separated small piles of three counters each (nine counters total), all counters visible, each pile a triangular arrangement. The first pile has amber counters, the second pile teal counters and the third pile blue counters. One student touches, but does not lift, one counter in the middle pile. NO handwritten labels or numbers and absolutely no extra loose counters.
 
 ## Target 24
 
@@ -100,6 +128,34 @@ Create one original panoramic anime classroom illustration for the MG3K maths ga
 
 Create one original panoramic anime classroom illustration for the MG3K maths games series. Warm Australian afternoon classroom light, bright lively collaboration between varied secondary students, natural tender expressions, clean thin linework and cel-shaded painterly colour, chestnut and teal classroom accents, original characters. Three quarter overhead composition, students on either side of the central game. Game is the visual focus on an OVERSIZED white or cream sheet spread across the desk; make game paper and clues large and readable with most meaningful details within the central 60 percent vertically because final export is a wide 21:9 centre crop. Keep the whole paper arrangement in the safe crop, broad composition with breathing room at either edge. No banners, typography or labels except the mathematical numerals/marks explicitly required. No trademarked or copyrighted characters. Depict exactly this game, not a generic boardgame: Tower of Hanoi. large piece of paper showing 3 clearly separate peg stations, with physically placed colourful cardstock discs of three distinct sizes, smaller above larger; students moving one small disc.
 
+## Peg Solitaire
+
+- Game: [#pegs](https://scisims3000.github.io/MG3K/#pegs)
+- Asset: [assets/games/pegs.webp](assets/games/pegs.webp)
+- Export: 1260 × 540 px (21:9) WebP
+- Alt text: A student points to a peg on a five-row triangular board with the top hole empty.
+- Review: 14 pegs and the single empty top hole show the starting board. The indicated left peg in row three has a legal jump to the top.
+
+![A student points to a peg on a five-row triangular board with the top hole empty.](assets/games/pegs.webp)
+
+**Generation prompt**
+
+Create one stand-alone extra-wide 21:9 original anime illustration. Australian high-school classroom, warm light through windows, four varied secondary students collaborating around a table. Same warm ochre/teal atmosphere and polished fine-line cel-shaded finish as a sunny classroom maths-game series. Draw a large flat cream sheet of paper in the foreground in plan view or very shallow perspective, making its rules and positions unmistakable. Keep the whole board clear of overlapping arms, and put all game evidence within the central vertical 65% so exact centre cropping preserves it. Do not add game titles, unrelated writing or logos. The ONLY board to draw is this: Draw a large triangular peg board on the sheet with five staggered rows of one, two, three, four and five circular holes. Put little brown peg markers in every hole EXCEPT the very top point, which is an empty hole. Show a student poised to select the leftmost peg in the third row. NO arrow, trajectory or motion trail; nobody is lifting a peg. Only one empty hole, exactly at the top. This is the start position of triangular peg solitaire.
+
+## Non-transitive Dice
+
+- Game: [#dice](https://scisims3000.github.io/MG3K/#dice)
+- Asset: [assets/games/dice.webp](assets/games/dice.webp)
+- Export: 1260 × 540 px (21:9) WebP
+- Alt text: Students compare three differently numbered dice on a paper chart with a circular A-to-B-to-C-to-A advantage.
+- Review: The face table and arrows match all three pairings (20 wins out of 36 each); the illustrative cubes bear no conflicting faces.
+
+![Students compare three differently numbered dice on a paper chart with a circular A-to-B-to-C-to-A advantage.](assets/games/dice.webp)
+
+**Generation prompt**
+
+Create one stand-alone extra-wide 21:9 original anime illustration. Australian high-school classroom, warm light through windows, four varied secondary students collaborating around a table. Same warm ochre/teal atmosphere and polished fine-line cel-shaded finish as a sunny classroom maths-game series. Draw a large flat cream sheet of paper in the foreground in plan view or very shallow perspective, making its rules and positions unmistakable. Keep the whole board clear of overlapping arms, and put all game evidence within the central vertical 65% so exact centre cropping preserves it. Do not add game titles, unrelated writing or logos. The ONLY board to draw is this: On the large paper show a cyclic diagram made from three large labelled colour circles and arrows: amber A is drawn above blue B and green C, with arrow A to B, B to C, C to A. Three little solid blank coloured cubes stand beside the circles as decoration, each perfectly plain with no pips or digits on any face. Below the cyclical diagram reproduce three neat rows exactly: `A 2 2 4 4 9 9`, `B 1 1 6 6 8 8`, `C 3 3 5 5 7 7`. No other numerals or letters.
+
 ## Sprouts
 
 - Game: [#sprouts](https://scisims3000.github.io/MG3K/#sprouts)
@@ -130,8 +186,4 @@ Create one original panoramic anime classroom illustration for the MG3K maths ga
 
 ## Still pending
 
-- Juniper Green: The valid 12 → 6 → 18 chain is visible, but the grid repeats multiple numbers, so it is not a playable Juniper Green board.
-- Nim: The pile labelled 7 contains six visible counters, while the student is lifting counters from the middle pile; the labels and depicted counts are ambiguous.
 - Hex: Rhombus and opposing coloured sides are recognisable, but the two marker counts differ by more than one for the depicted alternating position.
-- Peg Solitaire: The arrow for the depicted jump points across an already empty space toward an occupied position; that is not a legal jump.
-- Non-transitive Dice: The printed face table and cycle are correct, but the physical red and green dice show faces that cannot belong to their printed sets.
