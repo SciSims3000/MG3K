@@ -254,3 +254,26 @@ body.mg-game-fullscreen #app.mg-game-fullscreen {
   #app.mg-game-fullscreen .x-pile .toolbar { margin-bottom: 0; }
   #app.mg-game-fullscreen .pyramid .sum { flex-basis: 38px; }
 }
+
+/* Centre the whole play group, including the controls, rather than only
+   the board. The panel grows on short screens so it still scrolls from the
+   top; the first toolbar stays sticky once it reaches the viewport edge. */
+#app.mg-game-fullscreen > .layout > [data-game-play-panel] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: clamp(8px, 1.4dvh, 16px);
+  text-align: center;
+}
+#app.mg-game-fullscreen [data-game-play-panel] > :is(*, .toolbar:first-child) {
+  flex: 0 0 auto;
+  margin-block: 0;
+}
+#app.mg-game-fullscreen [data-game-play-panel] .toolbar {
+  justify-content: center;
+  align-items: center;
+}
+#app.mg-game-fullscreen .x-expression {
+  width: min(100%, 960px);
+}
+#app.mg-game-fullscreen .x-peg { align-items: center; }
