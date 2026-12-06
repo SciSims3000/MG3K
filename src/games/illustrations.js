@@ -31,6 +31,12 @@ export const illustrations = Object.freeze({
     "height": 540,
     "alt": "A student points to the centre of a highlighted plus shape on a large Lights Out grid."
   },
+  "hex": {
+    "path": "assets/games/hex.webp",
+    "width": 1260,
+    "height": 540,
+    "alt": "Students play Hex on a three-by-three paper hexagon board, with one amber counter down and a teal counter about to be placed."
+  },
   "chomp": {
     "path": "assets/games/chomp.webp",
     "width": 1260,

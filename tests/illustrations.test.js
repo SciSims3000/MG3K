@@ -8,6 +8,7 @@ import {gameIllustration, illustrations} from '../src/games/illustrations.js';
 const routes = ['juniper', 'pyramid', ...games.map(game => game.id)];
 
 test('game illustration data contains only valid game routes and checked 21:9 files', () => {
+  assert.deepEqual(Object.keys(illustrations).sort(), [...routes].sort());
   const hashes = new Set();
   for (const [route, art] of Object.entries(illustrations)) {
     assert.ok(routes.includes(route), route);

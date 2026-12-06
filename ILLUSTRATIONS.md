@@ -72,6 +72,20 @@ Create one original panoramic anime classroom illustration for the MG3K maths ga
 
 Create one original panoramic anime classroom illustration for the MG3K maths games series. Warm Australian afternoon classroom light, bright lively collaboration between varied secondary students, natural tender expressions, clean thin linework and cel-shaded painterly colour, chestnut and teal classroom accents, original characters. Three quarter overhead composition, students on either side of the central game. Game is the visual focus on an OVERSIZED white or cream sheet spread across the desk; make game paper and clues large and readable with most meaningful details within the central 60 percent vertically because final export is a wide 21:9 centre crop. Keep the whole paper arrangement in the safe crop, broad composition with breathing room at either edge. No banners, typography or labels except the mathematical numerals/marks explicitly required. No trademarked or copyrighted characters. Depict exactly this game, not a generic boardgame: Lights Out. large paper board with square grid cells coloured on or off, a student's fingertip on a cell with a highlighted orthogonal plus-shaped neighbourhood.
 
+## Hex
+
+- Game: [#hex](https://scisims3000.github.io/MG3K/#hex)
+- Asset: [assets/games/hex.webp](assets/games/hex.webp)
+- Export: 1260 × 540 px (21:9) WebP
+- Alt text: Students play Hex on a three-by-three paper hexagon board, with one amber counter down and a teal counter about to be placed.
+- Review: Nine interlocking hexagons form three staggered rows of three. Amber occupies one cell and Teal is considering its first reply. The sides are uncoloured rather than misleadingly mapped.
+
+![Students play Hex on a three-by-three paper hexagon board, with one amber counter down and a teal counter about to be placed.](assets/games/hex.webp)
+
+**Generation prompt**
+
+Original panoramic 21:9 fine-line anime art, same warm Australian high school maths classroom series, four teenagers puzzling over the tabletop. Large cream sheet on table, one game of Hex, drawn shallow three-quarter view. In the middle of the sheet draw a compact tilted parallelogram of NINE contiguous regular hexagonal cells in EXACTLY THREE parallel rows of THREE adjacent hexagonal cells each, each row shifted half a cell to the right of the previous row like a staircase; nominal shape 3x3 rhombus, not a regular six-sided hexagon and not a diamond silhouette with graduated row lengths. Black grid outlines only; absolutely no coloured border, labels, arrows, pips or writing. Show exactly one amber counter lying in one hexagon and a student hovering one teal counter above a different blank hexagon, the second move. No other counters on or off the board. Keep complete paper layout and all hands horizontal across central 60% height, with roomy edges for a wide centre crop. Original characters only. Do not draw square cells; nine interlocking real hexagons.
+
 ## Chomp
 
 - Game: [#chomp](https://scisims3000.github.io/MG3K/#chomp)
@@ -183,7 +197,3 @@ Create one original panoramic anime classroom illustration for the MG3K maths ga
 **Generation prompt**
 
 Create one original panoramic anime classroom illustration for the MG3K maths games series. Warm Australian afternoon classroom light, bright lively collaboration between varied secondary students, natural tender expressions, clean thin linework and cel-shaded painterly colour, chestnut and teal classroom accents, original characters. Three quarter overhead composition, students on either side of the central game. Game is the visual focus on an OVERSIZED white or cream sheet spread across the desk; make game paper and clues large and readable with most meaningful details within the central 60 percent vertically because final export is a wide 21:9 centre crop. Keep the whole paper arrangement in the safe crop, broad composition with breathing room at either edge. No banners, typography or labels except the mathematical numerals/marks explicitly required. No trademarked or copyrighted characters. Depict exactly this game, not a generic boardgame: Strike It Out. large sheet with a horizontal handwritten number line 0 through 20, pencil crosses on the numbers 3 and 5 and a circle around 8.
-
-## Still pending
-
-- Hex: Rhombus and opposing coloured sides are recognisable, but the two marker counts differ by more than one for the depicted alternating position.
