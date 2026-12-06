@@ -61,37 +61,196 @@ body.mg-game-fullscreen #app.mg-game-fullscreen {
   border-color: var(--accent);
   font-weight: 700;
 }
-#app.mg-game-fullscreen .x-grid { max-width: 720px; }
-#app.mg-game-fullscreen .x-svg { max-width: clamp(460px, calc(100dvh - 12rem), 720px); }
-#app.mg-game-fullscreen .x-pegs,
-#app.mg-game-fullscreen .board { max-width: 1000px; margin-inline: auto; }
-#app.mg-game-fullscreen .x-expression,
-#app.mg-game-fullscreen .x-dice { max-width: 850px; }
 
-@media (min-width: 900px) {
-  #app.mg-game-fullscreen [data-game-play-panel] {
-    font-size: 1.1rem;
-  }
-  #app.mg-game-fullscreen .x-target span {
-    font-size: clamp(44px, 4.5vw, 60px);
-    min-width: 1.65em;
-    text-align: center;
-  }
-  #app.mg-game-fullscreen .x-grid button,
-  #app.mg-game-fullscreen .number { min-height: 60px; font-size: 1.5rem; }
-  #app.mg-game-fullscreen .x-counters { font-size: 2rem; }
-  #app.mg-game-fullscreen .x-peg-hole { width: 56px; height: 56px; }
-  #app.mg-game-fullscreen .x-peg { min-height: 290px; }
-  #app.mg-game-fullscreen .x-discs { min-height: 225px; }
-  #app.mg-game-fullscreen .pyramid .slot {
-    flex-basis: 67px; height: 58px; font-size: 1.35rem;
-  }
-  /* Scale the entire Hex group together so its inline row offsets still
-     match the tile size. Without zoom support the original board is safe. */
-  #app.mg-game-fullscreen .x-hex {
-    width: max-content;
-    max-width: 100%;
-    margin-inline: auto;
-    zoom: 1.45;
-  }
+/* Allocate the viewport to the actual play surface, not just its container.
+   Width and height both constrain boards. On short screens gameplay can
+   scroll rather than shrinking controls below a usable touch size. */
+#app.mg-game-fullscreen [data-game-play-panel] {
+  --play-height: clamp(260px, calc(100dvh - 12rem), 1100px);
+  --control-size: clamp(1rem, 1.7vw, 1.55rem);
+  --board-gap: clamp(4px, 1vw, 14px);
+}
+#app.mg-game-fullscreen [data-game-play-panel] > :not(.toolbar:first-child) {
+  margin-inline: auto;
+}
+#app.mg-game-fullscreen [data-game-play-panel] > :is(p, .status, .toolbar:not(:first-child), h3) {
+  width: min(100%, 1350px);
+}
+#app.mg-game-fullscreen [data-game-play-panel] > :is(p, .status) {
+  font-size: clamp(1rem, 1.2vw, 1.35rem);
+}
+#app.mg-game-fullscreen [data-game-play-panel] > p {
+  margin-block: .6em;
+}
+
+/* Number grids and rectangular game boards. */
+#app.mg-game-fullscreen :is(.board, .x-grid) {
+  max-width: none;
+  gap: var(--board-gap);
+}
+#app.mg-game-fullscreen .x-grid {
+  width: min(100%, calc((var(--play-height) - 2rem) / var(--rows) * var(--columns)), 1350px);
+}
+#app.mg-game-fullscreen .x-grid > * {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  min-height: 36px;
+  padding: 0;
+  font-size: clamp(1rem, 3vw, 3rem);
+}
+#app.mg-game-fullscreen [data-game-id="strike"] .x-grid {
+  width: min(100%, 74vw, 1200px);
+}
+#app.mg-game-fullscreen [data-game-id="strike"] .x-number {
+  aspect-ratio: 1.4;
+}
+#app.mg-game-fullscreen .board {
+  width: min(100%, 1510px);
+  grid-template-columns: repeat(var(--juniper-columns), minmax(0, 1fr));
+}
+#app.mg-game-fullscreen .number {
+  min-height: clamp(48px, calc(var(--play-height) / var(--juniper-rows) - 14px), 160px);
+  padding: 0;
+  font-size: clamp(1.2rem, 3.8vw, 3.75rem);
+}
+
+/* Hex uses a single tile measure for width, height and row offsets. */
+#app.mg-game-fullscreen .x-hex {
+  --hex-step: min(calc((100vw - 48px) / (1.5 * var(--hex-n) - .5)), calc((var(--play-height) - 3rem) / (.77 * var(--hex-n) + .23)));
+  width: max-content;
+  max-width: 100%;
+  padding: 4px;
+  margin-block: 12px;
+}
+#app.mg-game-fullscreen .x-hex-row {
+  gap: 4px;
+  margin-top: 0;
+  margin-left: calc(var(--hex-row) * var(--hex-step) / 2);
+}
+#app.mg-game-fullscreen .x-hex-row + .x-hex-row {
+  margin-top: calc(-.23 * (var(--hex-step) - 4px));
+}
+#app.mg-game-fullscreen .x-hex-cell {
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  width: calc(var(--hex-step) - 4px);
+  min-width: calc(var(--hex-step) - 4px);
+  height: calc(var(--hex-step) - 4px);
+  font-size: clamp(1rem, 3vw, 3rem);
+}
+#app.mg-game-fullscreen .x-hex-cell:focus-visible {
+  background: var(--gold);
+  color: #183438;
+}
+
+/* Scalable drawing surfaces. Preserve their viewBoxes and hit targets. */
+#app.mg-game-fullscreen .x-svg {
+  max-width: min(calc(var(--play-height) - 2rem), 100%);
+}
+#app.mg-game-fullscreen #x-sprouts {
+  max-width: min(clamp(260px, calc(100dvh - 19rem), 980px), 100%);
+}
+#app.mg-game-fullscreen .x-edge.p0 { stroke: var(--muted); }
+
+/* Piece-based boards. */
+#app.mg-game-fullscreen .x-pegs { width: min(100%, 1350px); }
+#app.mg-game-fullscreen .x-peg {
+  min-height: clamp(220px, calc(var(--play-height) * .85), 720px);
+  font-size: var(--control-size);
+  padding: .75em .25em;
+}
+#app.mg-game-fullscreen .x-discs { gap: var(--board-gap); }
+#app.mg-game-fullscreen .x-disc {
+  font-size: var(--control-size);
+  padding-block: clamp(3px, 1.35dvh, 18px);
+}
+#app.mg-game-fullscreen .x-triangle {
+  --hole-size: clamp(38px, min(17vw, calc(var(--play-height) / 5 - var(--board-gap))), 180px);
+}
+#app.mg-game-fullscreen .x-triangle > div {
+  gap: var(--board-gap);
+  margin-block: var(--board-gap);
+}
+#app.mg-game-fullscreen .x-peg-hole {
+  width: var(--hole-size);
+  height: var(--hole-size);
+  font-size: clamp(1.25rem, 5vw, 4rem);
+}
+#app.mg-game-fullscreen #pyramids { width: min(100%, 1350px); }
+#app.mg-game-fullscreen .pyramid .row { gap: var(--board-gap); }
+#app.mg-game-fullscreen .pyramid .slot {
+  flex-basis: clamp(42px, 10vw, 170px);
+  height: clamp(42px, 9dvh, 130px);
+  font-size: clamp(1.15rem, 4vw, 3.5rem);
+}
+#app.mg-game-fullscreen [data-card] {
+  flex: 1 0 max(72px, 8%);
+  min-height: clamp(48px, 8dvh, 100px);
+  font-size: var(--control-size);
+}
+
+/* Compact activities get larger numbers, controls and distinct play areas. */
+#app.mg-game-fullscreen .x-target {
+  width: min(100%, 1350px);
+  gap: var(--board-gap);
+  margin-block: clamp(18px, 5dvh, 52px);
+}
+#app.mg-game-fullscreen .x-target span {
+  flex: 1 1 0;
+  text-align: center;
+  padding: clamp(18px, 9dvh, 136px) 2px;
+  font-size: clamp(1.65rem, min(10vw, 16dvh), 10rem);
+  line-height: 1;
+}
+#app.mg-game-fullscreen [data-game-id="dice"] .x-target span {
+  font-size: clamp(1.4rem, min(5vw, 10dvh), 5rem);
+  padding-block: clamp(15px, 4dvh, 70px);
+}
+#app.mg-game-fullscreen :is(.x-expression, .x-dice, .x-piles) {
+  width: min(100%, 1350px);
+  font-size: var(--control-size);
+}
+#app.mg-game-fullscreen :is(.x-expression, .x-dice) input {
+  padding: .8em;
+  font-size: inherit;
+}
+#app.mg-game-fullscreen [data-game-play-panel] > .toolbar:not(:first-child) > :is(button, label) {
+  font-size: var(--control-size);
+}
+#app.mg-game-fullscreen .x-piles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: var(--board-gap);
+}
+#app.mg-game-fullscreen .x-pile,
+#app.mg-game-fullscreen .x-dice label {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+  padding: clamp(12px, 2vw, 32px);
+  background: var(--bg);
+}
+#app.mg-game-fullscreen .x-pile {
+  min-height: clamp(175px, calc(var(--play-height) * .72), 540px);
+  display: flex;
+  flex-direction: column;
+}
+#app.mg-game-fullscreen .x-pile .toolbar { margin-top: auto; }
+#app.mg-game-fullscreen .x-pile button { flex: 1 0 max(72px, 27%); }
+#app.mg-game-fullscreen .x-counters {
+  font-size: clamp(1.45rem, 3.9vw, 4rem);
+  margin-block: .35em;
+}
+@media (min-width: 780px) {
+  #app.mg-game-fullscreen .x-dice { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #app.mg-game-fullscreen .x-dice label { padding-block: clamp(26px, 9dvh, 135px); }
+  #app.mg-game-fullscreen .x-dice input { padding-inline: .4em; }
+}
+@media (max-width: 600px) {
+  #app.mg-game-fullscreen .board { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  #app.mg-game-fullscreen .number { min-height: 48px; }
+  #app.mg-game-fullscreen [data-game-id="strike"] .x-grid { width: 100%; }
+  #app.mg-game-fullscreen .x-pile { min-height: 0; }
+  #app.mg-game-fullscreen .x-pile .toolbar { margin-bottom: 0; }
+  #app.mg-game-fullscreen .pyramid .sum { flex-basis: 38px; }
 }
