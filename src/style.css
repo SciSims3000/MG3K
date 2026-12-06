@@ -12,3 +12,22 @@
 .focus-view #scisimsSiteNav{display:none!important}body.focus-view.has-scisims-simulation-header>nav{padding-top:0!important}
 
 .scisims-site-nav .scisims-nav-toggle:hover,.scisims-site-nav .scisims-nav-toggle:focus-visible{background:rgba(255,255,255,.18);color:#fff;border-color:#ffffff80}
+
+/* The small fixed link is only a fallback when the shared banner is unavailable. */
+#scisimsSiteNav > .scisims-site-nav { min-width: 0; }
+body:has(#scisimsSiteNav > .scisims-site-nav) { padding-bottom: 0; }
+#scisimsSiteNav:has(> .scisims-site-nav) ~ .scisims-float { display: none; }
+
+/* Put the illustration after the game so it never pushes mobile controls down. */
+.game-art { margin: 1.25rem 0 0; }
+.game-art-image {
+  aspect-ratio: 21 / 9;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: .75rem;
+}
+.card .game-art-image { margin: 0 0 .8rem; }
+.game-art figcaption { margin-top: .4rem; font-size: .875rem; }
+body.focus-view .game-art, :fullscreen .game-art { display: none; }
