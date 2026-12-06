@@ -1,0 +1,97 @@
+/* Native fullscreen and browser/iframe fallback share the same isolated layout. */
+html:has(body.mg-game-fullscreen),
+body.mg-game-fullscreen {
+  overflow: hidden;
+}
+body.mg-game-fullscreen > :not(#app) {
+  display: none !important;
+}
+body.mg-game-fullscreen #app.mg-game-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  min-height: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background: var(--panel, #fff);
+  color: var(--ink);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#app.mg-game-fullscreen::backdrop {
+  background: var(--panel, #fff);
+}
+#app.mg-game-fullscreen > :not(.layout),
+#app.mg-game-fullscreen > .layout > :not([data-game-play-panel]) {
+  display: none !important;
+}
+#app.mg-game-fullscreen > .layout {
+  display: block;
+  margin: 0;
+}
+#app.mg-game-fullscreen > .layout > [data-game-play-panel] {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100dvh;
+  border: 0;
+  border-radius: 0;
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+#app.mg-game-fullscreen [data-game-play-panel] > .toolbar:first-child {
+  margin-top: 0;
+}
+
+/* Keep the exit in view on tall boards and long, narrow layouts. The
+   original toolbar stays in DOM order, so no duplicate controls are needed. */
+#app.mg-game-fullscreen [data-game-play-panel] > .toolbar:first-child {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin-inline: -6px;
+  padding: 8px 6px;
+  background: var(--panel, #fff);
+  border-bottom: 1px solid var(--line);
+}
+#app.mg-game-fullscreen .mg-game-fullscreen-toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  font-weight: 700;
+}
+#app.mg-game-fullscreen .x-grid { max-width: 720px; }
+#app.mg-game-fullscreen .x-svg { max-width: clamp(460px, calc(100dvh - 12rem), 720px); }
+#app.mg-game-fullscreen .x-pegs,
+#app.mg-game-fullscreen .board { max-width: 1000px; margin-inline: auto; }
+#app.mg-game-fullscreen .x-expression,
+#app.mg-game-fullscreen .x-dice { max-width: 850px; }
+
+@media (min-width: 900px) {
+  #app.mg-game-fullscreen [data-game-play-panel] {
+    font-size: 1.1rem;
+  }
+  #app.mg-game-fullscreen .x-target span {
+    font-size: clamp(44px, 4.5vw, 60px);
+    min-width: 1.65em;
+    text-align: center;
+  }
+  #app.mg-game-fullscreen .x-grid button,
+  #app.mg-game-fullscreen .number { min-height: 60px; font-size: 1.5rem; }
+  #app.mg-game-fullscreen .x-counters { font-size: 2rem; }
+  #app.mg-game-fullscreen .x-peg-hole { width: 56px; height: 56px; }
+  #app.mg-game-fullscreen .x-peg { min-height: 290px; }
+  #app.mg-game-fullscreen .x-discs { min-height: 225px; }
+  #app.mg-game-fullscreen .pyramid .slot {
+    flex-basis: 67px; height: 58px; font-size: 1.35rem;
+  }
+  /* Scale the entire Hex group together so its inline row offsets still
+     match the tile size. Without zoom support the original board is safe. */
+  #app.mg-game-fullscreen .x-hex {
+    width: max-content;
+    max-width: 100%;
+    margin-inline: auto;
+    zoom: 1.45;
+  }
+}

@@ -45,3 +45,9 @@ Solver scope: Nim, Chomp, Euclid, Lights Out, Hanoi and Peg Solitaire use exact 
 ## Game illustrations
 
 See the [illustration manifest and previews](ILLUSTRATIONS.md) for generated artwork, export dimensions and exact prompts. The game interface always comes first; illustrations appear below the controls and are hidden in fullscreen and focus modes.
+
+## Classroom controls
+
+Choose **Game fullscreen** inside any game's toolbar to expand just its play panel for projection. Site navigation, activity tabs, teaching notes and artwork are hidden. Choose **Exit game fullscreen** or press Escape to return without losing your game. If the browser blocks native fullscreen, the same game-only layout fills the browser window. The separate site-wide fullscreen control remains in the header.
+
+On the catalogue, choose **Spin the wheel** to select uniformly from all fourteen games. The result is announced and a **Play** link opens the winning game when you choose it. The wheel respects the browser's reduced-motion setting.
