@@ -1,7 +1,6 @@
 // The route is the canonical key for both the catalogue and the game page.
 // Only checked assets appear here; missing art must not request a placeholder.
-export const illustrations = Object.freeze({
-});
+export const illustrations = Object.freeze({});
 
 const escapeAttribute = value => value.replace(/[&<>"']/g, char => ({
   '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'

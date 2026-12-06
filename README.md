@@ -28,9 +28,9 @@ Seven engine tests pass using Node: rules, physical inventory limits, standard-d
 
 Juniper Green includes a persisted Help on/off toggle. With help off, legal-move highlights, move counts and analysis are hidden; all unused numbers can be attempted, and illegal attempts leave the turn unchanged. Five rows fit the standard deck; six do not. Custom compositions may support six rows.
 
-The floating SciSims home link reuses the atom mark from SciSims shared navigation. MG3K has its own SVG favicon.
+MG3K has its own SVG favicon. If the shared SciSims banner cannot load, a floating SciSims home link is available as a fallback.
 
-The full SciSims banner menu loads the shared SciSims navigation assets and links to Stage 4, Stage 5, Stage 6, Teacher Tools, Class and More. It collapses on mobile and hides in fullscreen/focus view.
+The full SciSims banner menu loads the shared SciSims navigation assets and links to Stage 4, Stage 5, Stage 6, Teacher Tools, Class, MG3K and More. It collapses on mobile and hides in fullscreen/focus view.
 
 ## Expanded collection
 
@@ -40,4 +40,8 @@ Each has Play, Investigate and Challenge modes, adjustable starting conditions w
 
 `src/games/catalogue.js` holds game metadata and teacher prompts; `rules.js` holds pure engines and solvers; `sprouts.js` checks planar drawing geometry; `ui.js` provides game controls; `games.css` styles the new boards. Twenty automated tests cover the original and new engines. All twelve analysis tools, suggested moves, undo and mobile routes were browser checked. The shared SciSims banner works on desktop and collapses into a working mobile menu.
 
-Solver scope: Nim, Chomp, Euclid, Lights Out, Hanoi and Peg Solitaire use exact algorithms. Target 24 enumerates operation trees using floating-point arithmetic with tolerance. Hex is exact on 3 × 3, heuristic on larger boards. Dots and Boxes is exact with at most 12 unclaimed edges, heuristic earlier. Strike It Out uses capped exact late-game search and a reply-count heuristic otherwise. Dice probabilities enumerate every face pair. Sprouts checks drawn polylines and offers sampled legal routes; it does not prove optimal strategy or absence of moves. A player may concede when no legal route can be found. Rule explanations and all artwork/interfaces were written for MG3K; the SciSims atom mark and navigation are shared ecosystem assets.
+Solver scope: Nim, Chomp, Euclid, Lights Out, Hanoi and Peg Solitaire use exact algorithms. Target 24 enumerates operation trees using floating-point arithmetic with tolerance. Hex is exact on 3 × 3, heuristic on larger boards. Dots and Boxes is exact with at most 12 unclaimed edges, heuristic earlier. Strike It Out uses capped exact late-game search and a reply-count heuristic otherwise. Dice probabilities enumerate every face pair. Sprouts checks drawn polylines and offers sampled legal routes; it does not prove optimal strategy or absence of moves. A player may concede when no legal route can be found. Rule explanations and interfaces were written for MG3K; the SciSims atom mark and navigation are shared ecosystem assets.
+
+## Game illustrations
+
+See the [illustration manifest and previews](ILLUSTRATIONS.md) for generated artwork, export dimensions and exact prompts. The game interface always comes first; illustrations appear below the controls and are hidden in fullscreen and focus modes.

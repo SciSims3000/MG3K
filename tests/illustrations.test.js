@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import test from 'node:test';
 import {games} from '../src/games/catalogue.js';
 import {gameIllustration, illustrations} from '../src/games/illustrations.js';
@@ -7,16 +8,16 @@ import {gameIllustration, illustrations} from '../src/games/illustrations.js';
 const routes = ['juniper', 'pyramid', ...games.map(game => game.id)];
 
 test('game illustration data contains only valid game routes and checked 21:9 files', () => {
-  const paths = new Set();
+  const hashes = new Set();
   for (const [route, art] of Object.entries(illustrations)) {
     assert.ok(routes.includes(route), route);
     assert.equal(art.width * 9, art.height * 21, route);
     assert.ok(art.alt.length > 20, route);
-    assert.ok(art.prompt.length > 120, route);
-    assert.match(art.path, /^assets\/games\/[a-z0-9]+\.webp$/);
-    assert.ok(!paths.has(art.path), route);
-    paths.add(art.path);
+    assert.equal(art.path, `assets/games/${route}.webp`, route);
     const file = readFileSync(new URL('../' + art.path, import.meta.url));
+    const hash = createHash('sha256').update(file).digest('hex');
+    assert.ok(!hashes.has(hash), `duplicate artwork on ${route}`);
+    hashes.add(hash);
     assert.equal(file.toString('ascii', 0, 4), 'RIFF', route);
     assert.equal(file.toString('ascii', 8, 12), 'WEBP', route);
     assert.ok(file.length < 225_000, route);
