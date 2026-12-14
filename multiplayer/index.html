@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battleship 3000 · MP3K</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../src/style.css"><link rel="stylesheet" href="battleship.css?v=1">
+</head><body><header><a class="brand" href="../">MP<span>3K</span><small>Multiplayer 3000</small></a><nav><a href="../">MG3K games</a><button id="full">⛶ Game fullscreen</button></nav></header>
+<main id="battle"><div class="eyebrow">SCISIMS3000 / NETWORKED PLAY</div><h1>Battleship 3000</h1>
+<p class="lead">Position your fleet. Predict your opponent. Take turns to find all five ships.</p>
+<section id="lobby" class="panel"><h2>Choose a game</h2><p>Online games use a private six-character room code. No names or student accounts are required.</p><div class="controls"><button id="create">Create online game</button><label>Room code <input id="code" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="ABC123"></label><button id="join">Join game</button><button id="practice">Practise against computer</button><button id="resume" hidden>Resume online game</button></div><p id="availability"></p></section>
+<section class="panel" id="play" hidden><div class="controls"><strong id="room"></strong><button id="copy" hidden>Copy room code</button><button id="leave">Leave game</button></div><p class="status" id="status" role="status" aria-live="polite"></p>
+<div id="setup" class="controls"><button id="random">Random placement</button><button id="rotate">Direction: horizontal</button><button id="undoShip">Undo ship</button><button id="clearFleet">Clear fleet</button><button id="ready">Lock fleet</button><span id="placing"></span></div>
+<div class="boards"><div><h2>Your fleet <small id="ownCount"></small></h2><div id="own" class="ocean"></div></div><div><h2>Target grid <small id="enemyCount"></small></h2><div id="target" class="ocean"></div></div></div>
+<p class="legend"><span>▰ Ship</span><span>× Hit</span><span>• Miss</span></p><button id="rematch" hidden>Request rematch</button></section>
+<p id="error" role="alert"></p><details><summary>How to play</summary><p>Create or join a room, place five straight ships of lengths 5, 4, 3, 3 and 2, then lock your fleet. Click a square on the target grid when it is your turn. Every shot passes the turn. Sink all five enemy ships to win. Discuss how probability changes after each hit or miss.</p></details></main>
+<footer>SCISIMS3000 ECOSYSTEM <span>MP3K · v0.1.0 · Prototype</span></footer><script type="module" src="battleship.js?v=1"></script></body></html>
