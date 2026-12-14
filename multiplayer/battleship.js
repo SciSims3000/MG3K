@@ -20,7 +20,7 @@ let enemy=[];
 function startPractice(){begin(true);enemy=randomFleet();state=freshPractice();render();}
 function accept(next){
  if(state?.round!==next.round&&state){draft=[];vertical=false;}
- state=next;render();
+ const changed=JSON.stringify(state)!==JSON.stringify(next);state=next;if(changed){const wasBusy=busy;busy=false;render();busy=wasBusy;}
 }
 function schedule(){
  clearTimeout(poll);
@@ -39,7 +39,7 @@ async function request(action,extra={},quiet=false){
   error(e.message+(state?' — retrying connection.':''));
   if(!state){leave(false);error(e.message);return;}
  }finally{
-  if(current===epoch){busy=false;if(state)render();schedule();}
+  if(current===epoch){busy=false;if(state&&!quiet)render();schedule();}
  }
 }
 async function connect(action){
